@@ -58,7 +58,7 @@ export const SignupPage: React.FC = () => {
         age--;
       }
       if (age < 18) {
-        setError('You must be at least 18 years old to join Wanderlust Meet.');
+        setError('You must be at least 18 years old to join Finding Mate.');
         return;
       }
     }
