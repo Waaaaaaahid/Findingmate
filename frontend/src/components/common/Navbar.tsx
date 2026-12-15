@@ -67,10 +67,10 @@ export const Navbar: React.FC = () => {
             </div>
             <div>
               <span className="text-xl font-bold font-serif tracking-tight text-[#174C3B]">
-                Wanderlust<span className="text-[#E89A55]">Meet</span>
+                Finding<span className="text-[#E89A55]">Mate</span>
               </span>
               <span className="hidden sm:block text-[10px] tracking-wider uppercase text-[#777F79] font-medium -mt-1">
-                Global Travel Network
+                Real-world Connections
               </span>
             </div>
           </Link>
