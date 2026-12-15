@@ -1,10 +1,10 @@
 # Findingmate
 
-## Wanderlust Meet — Global Travel Meetup Marketplace
+## Finding Mate — Social Discovery & Real-World Meetups
 
 > "Meet people. Explore places. Share experiences."
 
-**Wanderlust Meet** is a global travel networking and meetup marketplace connecting international tourists with local residents, solo travelers with companions, and visitors in the same destination. 
+**Finding Mate** is a social discovery platform connecting people through shared interests, local meetups, travel companionship and real-world experiences. It helps locals and travellers discover people and activities around the places they visit. 
 
 This platform is strictly **not a dating application**, **not a travel booking application**, and **not a generic social media feed**. It is a purpose-built marketplace for cultural discoveries, photography walks, food crawls, and group travel meetups.
 
@@ -108,7 +108,7 @@ Seeded accounts share the locally configured `SEED_DEMO_PASSWORD`. Set a unique 
 
 ### 2. Start the Backend API
 \`\`\`bash
-cd global-travel-meetup/backend
+cd finding-mate/backend
 npm install
 npm run seed     # (Optional: seeds sample users, trips, and meetups)
 npm run dev      # Runs API server on http://localhost:5000
@@ -116,7 +116,7 @@ npm run dev      # Runs API server on http://localhost:5000
 
 ### 3. Start the Frontend Application
 \`\`\`bash
-cd global-travel-meetup/frontend
+cd finding-mate/frontend
 npm install
 npm run dev      # Runs Vite dev server on http://localhost:5173
 \`\`\`
