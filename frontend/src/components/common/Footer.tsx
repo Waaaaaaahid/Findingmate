@@ -14,14 +14,14 @@ export const Footer: React.FC = () => {
                 <Compass className="w-4 h-4" />
               </div>
               <span className="text-lg font-bold font-serif text-[#174C3B]">
-                Wanderlust<span className="text-[#E89A55]">Meet</span>
+                Finding<span className="text-[#E89A55]">Mate</span>
               </span>
             </div>
             <p className="text-xs text-[#777F79] leading-relaxed">
               "Meet people. Explore places. Share experiences."
             </p>
             <p className="text-xs text-[#777F79] leading-relaxed">
-              A premium global travel meetup marketplace connecting international travelers and local residents for authentic cultural discoveries and shared adventures.
+              A social discovery community helping people meet, explore places, join real-world meetups and share experiences.
             </p>
           </div>
 
@@ -81,14 +81,14 @@ export const Footer: React.FC = () => {
             <div className="bg-[#E5EEE8]/60 p-3.5 rounded-xl border border-[#E8EAE6] text-xs text-[#202522] space-y-1.5">
               <p className="font-semibold text-[#174C3B]">Not a dating app.</p>
               <p className="text-[11px] text-[#777F79]">
-                Wanderlust Meet is strictly for cultural exchanges, travel companionship, and group city discoveries.
+                Finding Mate is built for genuine friendships, shared interests, travel companionship and real-world meetups — not dating.
               </p>
             </div>
           </div>
         </div>
 
         <div className="pt-6 border-t border-[#E8EAE6] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#777F79]">
-          <p>© 2026 Wanderlust Meet Inc. All rights reserved.</p>
+          <p>© 2026 Finding Mate. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <span>Designed with care for global explorers</span>
             <span>Privacy First</span>
